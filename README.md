@@ -1,5 +1,11 @@
 # Shall
 
+> **This repository is a mirror, and it is archived.** The canonical repository is
+> **`SYKhayyat/Shall`**, and everything here — every commit, with its history — was merged into
+> it on 2026-12-03 (`2f657b19`, the merge of `shall-slim`'s 14 commits). The suite this checkout
+> did not carry is in the canonical tree. Work, issues and pull requests belong there.
+
+
 Declarative configuration for a machine: you write down what it should have, and `sync` makes
 the machine match. The name is what a line in that file means: *this machine **shall** have
 ripgrep.*

@@ -1,7 +1,9 @@
 # FARM-NOTE — this checkout has no test suite
 
-The `tests/` tree is **not present in this repository**. It was removed so the
-project fits an environment's file-count limit.
+**This note is obsolete and is kept only because it was true here.** The `tests/` tree was
+**not present in this repository** — it had been removed so the project fit an environment's
+file-count limit — and on 2026-12-03 this repository was merged into `SYKhayyat/Shall`, where
+the suite is. The canonical tree is the one with the tests in it.
 
 What that means for anyone working here:
 
